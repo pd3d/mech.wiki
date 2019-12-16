@@ -26,6 +26,15 @@
    * `sudo apt-get install libatlas-base-dev gfortran`
    * `sudo apt-get install python3-dev`
 
+1. Download OpenCv 4 for your Raspberry Pi
+   * `cd ~`
+   * `wget -O opencv.zip https://github.com/opencv/opencv/archive/4.0.0.zip`
+   * `wget -O opencv_contrib.zip https://github.com/opencv/opencv_contrib/archive/4.0.0.zip`
+   * `unzip opencv.zip`
+   * `unzip opencv_contrib.zip`
+   * `mv opencv-4.0.0 opencv`
+   * `mv opencv_contrib-4.0.0 opencv_contrib`
+
 
 ### References
 1. [Raspbian Os](https://www.raspberrypi.org/downloads/raspbian/)
