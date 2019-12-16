@@ -35,6 +35,9 @@
    * `mv opencv-4.0.0 opencv`
    * `mv opencv_contrib-4.0.0 opencv_contrib`
 
+1. Configure your Python 3 virtual environment for OpenCV 4
+   * `wget https://bootstrap.pypa.io/get-pip.py`
+   * `sudo python3 get-pip.py`
 
 ### References
 1. [Raspbian Os](https://www.raspberrypi.org/downloads/raspbian/)
