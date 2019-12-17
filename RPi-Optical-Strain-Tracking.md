@@ -54,6 +54,7 @@
    * `pip install numpy`
 
 1. CMake and compile OpenCv 4 for Raspberry Pi
+   > **NOTE:** This section was based of [2] and corrected using the changes from [4]
    * `cd ~/opencv`
    * `mkdir build`
    * `cd build`
@@ -73,3 +74,4 @@
 1. [Raspbian Os](https://www.raspberrypi.org/downloads/raspbian/)
 1. [Install OpenCV 4 on your Raspberry Pi](https://www.pyimagesearch.com/2018/09/26/install-opencv-4-on-your-raspberry-pi/)
 1. [Virtualenv Workon ERROR: Command Not Found](https://stackoverflow.com/questions/34611394/virtualenv-workon-command-not-found)
+1. [NEON does NOT get enabled on ARM](https://github.com/opencv/opencv/issues/8945)
