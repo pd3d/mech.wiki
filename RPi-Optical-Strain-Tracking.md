@@ -36,9 +36,22 @@
    * `mv opencv_contrib-4.0.0 opencv_contrib`
 
 1. Configure your Python 3 virtual environment for OpenCV 4
+   > **NOTE:** This section was based of [2] and corrected using the changes from [3]
    * `wget https://bootstrap.pypa.io/get-pip.py`
    * `sudo python3 get-pip.py`
+   * `sudo pip install virtualenv virtualenvwrapper`
+   * `sudo rm -rf ~/get-pip.py ~/.cache/pip`
+   * Modify `~/.bashrc` to enable the virtual environment call on every shell:
+     * `sudo nano ~/.bashrc`
+     * Append:
+       ```
+         export WORKON_HOME=~/.virtualenvs
+         export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
+         source /usr/local/bin/virtualenvwrapper.sh
+       ```
+      
 
 ### References
 1. [Raspbian Os](https://www.raspberrypi.org/downloads/raspbian/)
 1. [Install OpenCV 4 on your Raspberry Pi](https://www.pyimagesearch.com/2018/09/26/install-opencv-4-on-your-raspberry-pi/)
+1. [Virtualenv Workon ERROR: Command Not Found](https://stackoverflow.com/questions/34611394/virtualenv-workon-command-not-found)
