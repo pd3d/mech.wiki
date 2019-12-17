@@ -49,7 +49,25 @@
          export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
          source /usr/local/bin/virtualenvwrapper.sh
        ```
-      
+1. Install Numpy within the virtual environment
+   * Ensure that you are within the virtual environment `workon cv`
+   * `pip install numpy`
+
+1. CMake and compile OpenCv 4 for Raspberry Pi
+   * `cd ~/opencv`
+   * `mkdir build`
+   * `cd build`
+   * Then execute `cmake` with the following flags:
+     ```
+       cmake -D CMAKE_BUILD_TYPE=RELEASE \
+             -D CMAKE_INSTALL_PREFIX=/usr/local \
+             -D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules \
+             -D ENABLE_VFPV3=ON \
+             -D BUILD_TESTS=OFF \
+             -D OPENCV_ENABLE_NONFREE=ON \
+             -D INSTALL_PYTHON_EXAMPLES=OFF \
+             -D BUILD_EXAMPLES=OFF ..
+     ```
 
 ### References
 1. [Raspbian Os](https://www.raspberrypi.org/downloads/raspbian/)
